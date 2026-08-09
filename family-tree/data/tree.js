@@ -14520,9 +14520,9 @@ window.TREE_DATA = {
      "inMemoriam": false,
      "photo": "photos/li-xu.jpg",
      "bio": null,
-     "note": "now at Ford Motor Company, Michigan",
+     "note": "Staff Engineer at Ford Motor Company",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
