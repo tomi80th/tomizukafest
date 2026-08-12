@@ -21535,6 +21535,24 @@ window.TREE_DATA = {
      "children": []
     },
     {
+     "id": "sixiao-he",
+     "name": "Sixiao He",
+     "batch": "PhD Candidate",
+     "kind": "current",
+     "year": null,
+     "decade": "Current",
+     "educator": false,
+     "affiliation": null,
+     "title": null,
+     "inMemoriam": false,
+     "photo": "photos/sixiao-he.jpg",
+     "bio": null,
+     "note": "PhD at Tsinghua University",
+     "homepage": null,
+     "provisional": false,
+     "children": []
+    },
+    {
      "id": "xiang-ji",
      "name": "Xiang Ji",
      "batch": "PhD Candidate",
