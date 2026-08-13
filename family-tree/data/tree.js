@@ -12181,9 +12181,9 @@ window.TREE_DATA = {
        "inMemoriam": false,
        "photo": "photos/jian-chu.jpg",
        "bio": null,
-       "note": "Autonomous ground vehicles / stochastic optimal control; now at WeRide.AI",
+       "note": "Motion Planning Engineer at Rivian",
        "homepage": null,
-       "provisional": true,
+       "provisional": false,
        "children": []
       },
       {
