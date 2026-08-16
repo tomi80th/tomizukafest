@@ -22395,6 +22395,24 @@ window.TREE_DATA = {
    "children": []
   },
   {
+   "id": "yiren-rong",
+   "name": "Yiren Rong",
+   "batch": "PhD Candidate",
+   "kind": "current",
+   "year": null,
+   "decade": "Current",
+   "educator": false,
+   "affiliation": null,
+   "title": null,
+   "inMemoriam": false,
+   "photo": null,
+   "bio": null,
+   "note": null,
+   "homepage": null,
+   "provisional": false,
+   "children": []
+  },
+  {
    "id": "wang-yixiao",
    "name": "Yixiao Wang",
    "batch": "PhD Candidate",
