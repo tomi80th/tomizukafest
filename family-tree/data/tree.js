@@ -1448,14 +1448,14 @@ window.TREE_DATA = {
      "year": 1992,
      "decade": "1990s",
      "educator": true,
-     "affiliation": "Tufts University (2012-2023, Mechanical Engineering); previously Carnegie Mellon (19 years); currently Adjunct Professor, Carnegie Mellon",
-     "title": "Professor (retired from Tufts); Adjunct Professor at CMU",
+     "affiliation": "Carnegie Mellon, Tufts University",
+     "title": "Professor",
      "inMemoriam": false,
      "photo": "photos/william-messner.jpg",
-     "bio": null,
+     "bio": "Grew up in Amesbury, MA. BS in mathematics (MIT 1985), MS and PhD in mechanical engineering (UC Berkeley, 1989, 1992). Professor of mechanical (Carnegie Mellon 1993-2012) and (Tufts 2012-2019). Currently a self-employed consultant, advisor to several start-ups, and an adjunct professor of ME.",
      "note": null,
-     "homepage": null,
-     "provisional": true,
+     "homepage": "https://www.linkedin.com/in/williammessner/",
+     "provisional": false,
      "children": []
     },
     {
@@ -3447,26 +3447,26 @@ window.TREE_DATA = {
        "children": []
       },
       {
-       "id": "ben-greenberg",
-       "name": "Ben Greenberg",
-       "batch": "PhD Candidate",
-       "kind": "current",
-       "year": null,
-       "decade": "Current",
+       "id": "chunchu-zhu",
+       "name": "Chunchu Zhu",
+       "batch": "PhD 2025",
+       "kind": "phd",
+       "year": 2025,
+       "decade": "2020s",
        "educator": false,
        "affiliation": null,
        "title": null,
        "inMemoriam": false,
-       "photo": null,
+       "photo": "photos/chunchu-zhu.jpg",
        "bio": null,
-       "note": "PhD student, MAE, Rutgers, 2022-",
+       "note": "Research Engineer at Ford Motor Company",
        "homepage": null,
-       "provisional": true,
+       "provisional": false,
        "children": []
       },
       {
-       "id": "chunchu-zhu",
-       "name": "Chunchu Zhu",
+       "id": "ben-greenberg",
+       "name": "Ben Greenberg",
        "batch": "PhD Candidate",
        "kind": "current",
        "year": null,
@@ -4815,9 +4815,9 @@ window.TREE_DATA = {
      "inMemoriam": false,
      "photo": null,
      "bio": null,
-     "note": "research engineer at Apple",
+     "note": "Camera Control System Engineer at Apple",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
@@ -12181,9 +12181,9 @@ window.TREE_DATA = {
        "inMemoriam": false,
        "photo": "photos/jian-chu.jpg",
        "bio": null,
-       "note": "Autonomous ground vehicles / stochastic optimal control; now at WeRide.AI",
+       "note": "Motion Planning Engineer at Rivian",
        "homepage": null,
-       "provisional": true,
+       "provisional": false,
        "children": []
       },
       {
@@ -12205,6 +12205,24 @@ window.TREE_DATA = {
        "children": []
       },
       {
+       "id": "jiamin-xu",
+       "name": "Jiamin Xu",
+       "batch": "PhD 2025",
+       "kind": "phd",
+       "year": 2025,
+       "decade": "2020s",
+       "educator": false,
+       "affiliation": null,
+       "title": null,
+       "inMemoriam": false,
+       "photo": "photos/jiamin-xu.jpg",
+       "bio": "Ph.D. student from 2022 Fall to 2025 Winter under Prof. Dongmei Chen, working on autonomous drilling system and event detection system. Joined Fervo Energy before it's IPO and have been leading the AI revolution of the company.",
+       "note": "AI Applications Engineer in Fervo Energy",
+       "homepage": "https://jiaminx7.github.io/Website/",
+       "provisional": false,
+       "children": []
+      },
+      {
        "id": "yifan-zhang",
        "name": "Yifan Zhang",
        "batch": "PhD 2025",
@@ -12218,24 +12236,6 @@ window.TREE_DATA = {
        "photo": "photos/yifan-zhang.jpg",
        "bio": null,
        "note": "Drillstring vibration dynamics / ROP optimization; co-advised with Prof. van Oort",
-       "homepage": null,
-       "provisional": true,
-       "children": []
-      },
-      {
-       "id": "jiamin-xu",
-       "name": "Jiamin Xu",
-       "batch": "PhD 2026",
-       "kind": "phd",
-       "year": 2026,
-       "decade": "2020s",
-       "educator": false,
-       "affiliation": null,
-       "title": null,
-       "inMemoriam": false,
-       "photo": "photos/jiamin-xu.jpg",
-       "bio": null,
-       "note": "Modeling and control of directional drilling and hydraulics; defended per lab news",
        "homepage": null,
        "provisional": true,
        "children": []
@@ -14520,9 +14520,9 @@ window.TREE_DATA = {
      "inMemoriam": false,
      "photo": "photos/li-xu.jpg",
      "bio": null,
-     "note": "now at Ford Motor Company, Michigan",
+     "note": "Staff Engineer at Ford Motor Company",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
@@ -14538,9 +14538,9 @@ window.TREE_DATA = {
      "inMemoriam": false,
      "photo": "photos/jianqin-gong.jpg",
      "bio": null,
-     "note": "now at Maxtor Inc., California",
+     "note": "Mechatronics Engineer at KLA",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
@@ -15258,10 +15258,28 @@ window.TREE_DATA = {
      "affiliation": null,
      "title": null,
      "inMemoriam": false,
-     "photo": null,
-     "bio": null,
-     "note": null,
+     "photo": "photos/zeshen-chen.jpg",
+     "bio": "Zeshen Chen received his Ph.D. in Mechanical Engineering from Purdue University in 2025 under the supervision of Prof. Bin Yao. He is currently a Staff Engineer at Western Digital in San Jose, California.",
+     "note": "Staff Engineer at Western Digital",
      "homepage": null,
+     "provisional": false,
+     "children": []
+    },
+    {
+     "id": "sesha-charla",
+     "name": "Sesha Charla",
+     "batch": "PhD 2026",
+     "kind": "phd",
+     "year": 2026,
+     "decade": "2020s",
+     "educator": false,
+     "affiliation": null,
+     "title": null,
+     "inMemoriam": false,
+     "photo": "photos/sesha-charla.jpg",
+     "bio": null,
+     "note": "System Analyst at Intuitive Surgical",
+     "homepage": "https://seshacharla.github.io/",
      "provisional": false,
      "children": []
     },
@@ -16448,8 +16466,10 @@ window.TREE_DATA = {
    "affiliation": null,
    "title": null,
    "inMemoriam": false,
-   "photo": null,
-   "children": []
+   "photo": "photos/niu-weiguang.jpg",
+   "children": [],
+   "provisional": false,
+   "note": "IC Engineer at Broadcom"
   },
   {
    "id": "smith-craig",
@@ -16476,8 +16496,11 @@ window.TREE_DATA = {
    "affiliation": null,
    "title": null,
    "inMemoriam": false,
-   "photo": null,
-   "children": []
+   "photo": "photos/wang-jeng-yu.jpg",
+   "children": [],
+   "provisional": false,
+   "bio": "My experience is in the areas of mechatronic system from concept design to volume production focusing on embedded firmware development, software application development, and dynamic motion control",
+   "note": "Director of Engineering, Western Digital"
   },
   {
    "id": "feng-kai-ten",
@@ -16996,6 +17019,24 @@ window.TREE_DATA = {
    ]
   },
   {
+   "id": "soichi-ibarakiibaraki-hiroshima-u-ac-jp",
+   "name": "Soichi Ibarakiibaraki@hiroshima-u.ac.jp",
+   "batch": "PhD 2000",
+   "kind": "phd",
+   "year": 2000,
+   "decade": "2000s",
+   "educator": true,
+   "affiliation": "Hiroshima University",
+   "title": "Professor",
+   "inMemoriam": false,
+   "photo": "photos/soichi-ibarakiibaraki-hiroshima-u-ac-jp.jpg",
+   "bio": "2001-2016 assistant and associate professor at Kyoto University, 2016-now professor at Hiroshima University",
+   "note": null,
+   "homepage": "https://mecdes.hiroshima-u.ac.jp/~ibaraki.h0523/",
+   "provisional": false,
+   "children": []
+  },
+  {
    "id": "li-yi",
    "name": "Yi Li",
    "batch": "PhD 2000",
@@ -17035,7 +17076,10 @@ window.TREE_DATA = {
    "title": null,
    "inMemoriam": false,
    "photo": "photos/zhu-bo.jpg",
-   "children": []
+   "children": [],
+   "provisional": false,
+   "bio": "Ventured through various startups and worked at leading semiconductor equipment companies before becoming an investor supporting innovations",
+   "note": "Managing Partner at Richland Capital"
   },
   {
    "id": "cloet-carlo",
@@ -20723,9 +20767,9 @@ window.TREE_DATA = {
      "inMemoriam": false,
      "photo": null,
      "bio": null,
-     "note": "now at Instinct Robotics",
+     "note": "COO at Instinct Robotics",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
@@ -21491,6 +21535,24 @@ window.TREE_DATA = {
      "children": []
     },
     {
+     "id": "sixiao-he",
+     "name": "Sixiao He",
+     "batch": "PhD Candidate",
+     "kind": "current",
+     "year": null,
+     "decade": "Current",
+     "educator": false,
+     "affiliation": null,
+     "title": null,
+     "inMemoriam": false,
+     "photo": "photos/sixiao-he.jpg",
+     "bio": null,
+     "note": "PhD at Tsinghua University",
+     "homepage": null,
+     "provisional": false,
+     "children": []
+    },
+    {
      "id": "xiang-ji",
      "name": "Xiang Ji",
      "batch": "PhD Candidate",
@@ -22190,7 +22252,9 @@ window.TREE_DATA = {
    "inMemoriam": false,
    "photo": "photos/chang-wei-jer.jpg",
    "children": [],
-   "provisional": false
+   "provisional": false,
+   "note": "Autopilot Engineer at Tesla",
+   "homepage": "https://weijer-chang.github.io/"
   },
   {
    "id": "xie-yichen",
@@ -22205,7 +22269,9 @@ window.TREE_DATA = {
    "inMemoriam": false,
    "photo": "photos/xie-yichen.jpg",
    "children": [],
-   "provisional": false
+   "provisional": false,
+   "note": "Research Scientist at Luma AI",
+   "homepage": "https://yichen928.github.io/"
   },
   {
    "id": "li-yiheng",
@@ -22325,6 +22391,24 @@ window.TREE_DATA = {
    "bio": "Jeff is currently a Ph.D. student at UC Berkeley. His current work centers on tactile-enabled dexterous manipulation.",
    "note": "UC Berkeley",
    "homepage": "https://jeffwli.github.io/",
+   "provisional": false,
+   "children": []
+  },
+  {
+   "id": "yiren-rong",
+   "name": "Yiren Rong",
+   "batch": "PhD Candidate",
+   "kind": "current",
+   "year": null,
+   "decade": "Current",
+   "educator": false,
+   "affiliation": null,
+   "title": null,
+   "inMemoriam": false,
+   "photo": null,
+   "bio": null,
+   "note": null,
+   "homepage": null,
    "provisional": false,
    "children": []
   },

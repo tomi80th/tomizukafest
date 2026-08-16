@@ -101,8 +101,9 @@
   "confidence": "high"
  },
  "zhu-bo": {
-  "source": "https://globalventuring.com/corporate/emerging-leaders-qa-bo-zhu-lam-capital/",
-  "confidence": "medium"
+  "source": "https://drive.google.com/uc?export=download&id=1Ay1oQv7oSbvjKj7KjltL7JOcLqsFpTqT",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-07"
  },
  "cloet-carlo": {
   "source": "https://web.archive.org/web/20010502132651/http://www.me.berkeley.edu/~ccloet/home.html",
@@ -443,8 +444,9 @@
   "confidence": "high (MSC lab site)"
  },
  "chang-wei-jer": {
-  "source": "https://msc.berkeley.edu/assets/images/people/weijer.jpg",
-  "confidence": "high (MSC lab site)"
+  "source": "https://drive.google.com/uc?export=download&id=1JYfYjpF6ghbzeieBWjZ09AwBOblsdj2_",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-07"
  },
  "kobashi-keita": {
   "source": "https://msc.berkeley.edu/assets/images/people/kobashi.jpg",
@@ -1197,9 +1199,9 @@
   "ingested": "2026-07-05"
  },
  "jiamin-xu": {
-  "source": "https://www.apscl.me.utexas.edu/wp-content/uploads/2024/09/Jiamin.jpg",
+  "source": "https://drive.google.com/uc?export=download&id=1sGtQ4ybR5__9CeVvkEm4-DIYyKC0XjHi",
   "confidence": "self-submitted (survey)",
-  "ingested": "2026-07-05"
+  "ingested": "2026-08-12"
  },
  "anjali-patel": {
   "source": "https://www.apscl.me.utexas.edu/wp-content/uploads/2021/09/Patel(2533x2904).jpg",
@@ -2062,9 +2064,9 @@
   "ingested": "2026-07-05"
  },
  "william-messner": {
-  "source": "https://theconversation.com/profiles/william-c-messner-288376",
-  "confidence": "high (faculty-page hunt)",
-  "ingested": "2026-07-05"
+  "source": "https://drive.google.com/uc?export=download&id=1BoV0o_euAg-hjaPF5cTFO8nOO0nInAqw",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-07"
  },
  "perry-y-li": {
   "source": "https://cse.umn.edu/me/perry-li",
@@ -2985,5 +2987,40 @@
   "source": "https://drive.google.com/uc?export=download&id=1AN57ZFpnstoExdDmD-o7NLrZzd15LKjL",
   "confidence": "self-submitted (survey)",
   "ingested": "2026-08-03"
+ },
+ "soichi-ibarakiibaraki-hiroshima-u-ac-jp": {
+  "source": "https://drive.google.com/uc?export=download&id=1j2OSWNkucIMuwKjJmEU0YBwdkESU1exV",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-04"
+ },
+ "zeshen-chen": {
+  "source": "https://drive.google.com/uc?export=download&id=1g3owjOGmxfmjtSj_XNsmnVgKGmKI8XGu",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-04"
+ },
+ "sesha-charla": {
+  "source": "https://drive.google.com/uc?export=download&id=1QMTx1HaRPuUjZeZ7FwyIbIcDC4QxvhbM",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-07"
+ },
+ "wang-jeng-yu": {
+  "source": "https://drive.google.com/uc?export=download&id=1pJWqXbedlyK5BOp-hhuGmm_VJY3CC3PQ",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-07"
+ },
+ "niu-weiguang": {
+  "source": "https://drive.google.com/uc?export=download&id=1jqNsP116V-BF4yVAmFJQIHB4D973VsGm",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-08"
+ },
+ "sixiao-he": {
+  "source": "https://drive.google.com/uc?export=download&id=19HRpL4wx_Snniwkrb5zZJS8umWNaxZL5",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-12"
+ },
+ "chunchu-zhu": {
+  "source": "https://drive.google.com/uc?export=download&id=15UjW4qkFRKwcjnA6fciMY9qkyM6wm6rp",
+  "confidence": "self-submitted (survey)",
+  "ingested": "2026-08-13"
  }
 }
