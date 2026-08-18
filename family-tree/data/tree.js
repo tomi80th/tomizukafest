@@ -15042,11 +15042,11 @@ window.TREE_DATA = {
      "affiliation": null,
      "title": null,
      "inMemoriam": false,
-     "photo": null,
+     "photo": "photos/chao-li.jpg",
      "bio": null,
      "note": "co-advised (Zhejiang University, PhD 2018)",
      "homepage": null,
-     "provisional": true,
+     "provisional": false,
      "children": []
     },
     {
