@@ -3980,14 +3980,14 @@ window.TREE_DATA = {
      "year": 2006,
      "decade": "2000s",
      "educator": true,
-     "affiliation": "Yonsei University, School of Mechanical Engineering",
+     "affiliation": "Yonsei University, Michigan State University",
      "title": "Professor",
      "inMemoriam": false,
      "photo": "photos/jongeun-choi.jpg",
-     "bio": null,
+     "bio": "Professor of School of Mechanical Engineering, Machine Learning and Control Systems Lab. Physical AI",
      "note": null,
-     "homepage": null,
-     "provisional": true,
+     "homepage": "https://mlcs.yonsei.ac.kr/",
+     "provisional": false,
      "children": [
       {
        "id": "yunfei-xu",
