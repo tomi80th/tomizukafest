@@ -1527,7 +1527,26 @@ window.TREE_DATA = {
        "note": null,
        "homepage": null,
        "provisional": true,
-       "children": []
+       "children": [
+        {
+         "id": "mengjie-yu",
+         "name": "Mengjie Yu",
+         "batch": "PhD 2010",
+         "kind": "phd",
+         "year": 2010,
+         "decade": "2010s",
+         "educator": true,
+         "affiliation": null,
+         "title": null,
+         "inMemoriam": false,
+         "photo": null,
+         "bio": null,
+         "note": null,
+         "homepage": null,
+         "provisional": false,
+         "children": []
+        }
+       ]
       },
       {
        "id": "dongjun-dj-lee",
